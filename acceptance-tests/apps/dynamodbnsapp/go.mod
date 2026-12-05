@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.25
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.7
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.4
-	github.com/cloudfoundry-community/go-cfenv v1.25.0
+	github.com/cloudfoundry-community/go-cfenv v1.25.1
 	github.com/mitchellh/mapstructure v1.5.0
 )
 
