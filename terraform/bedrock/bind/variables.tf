@@ -11,6 +11,6 @@ variable "ttl_expires_at" { type = string }
 variable "cf_context_json" { type = string }
 variable "cf_originating_identity_json" { type = string }
 variable "cf_app_guid" {
-	type    = string
-	default = ""
+  type    = string
+  default = ""
 }

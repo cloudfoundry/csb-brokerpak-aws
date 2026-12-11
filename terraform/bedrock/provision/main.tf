@@ -22,6 +22,8 @@ resource "aws_iam_policy" "bedrock_access" {
         Action = [
           "bedrock:ListFoundationModels",
           "bedrock:GetFoundationModel",
+          "bedrock:ListInferenceProfiles",
+          "bedrock:GetInferenceProfile",
         ]
         Resource = "*"
       },

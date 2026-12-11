@@ -4,8 +4,8 @@ variable "ttl_hours" { type = number }
 variable "models" { type = string }
 variable "budget_amount" { type = number }
 variable "budget_alert_email" {
-	type    = string
-	default = ""
+  type    = string
+  default = ""
 }
 variable "labels" { type = map(any) }
 variable "cf_context_json" { type = string }
